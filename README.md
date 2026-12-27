@@ -1,5 +1,7 @@
 # Device Atlas · 医疗器械原理图谱
 
+[下载 ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE) · [器械预览](checks/v2/1366-pulse.png)
+
 转动模型、拆开外壳，沿着信号链观察干扰如何改变读数。图谱提供中英文两种语言，涵盖 16 种设备、80 个组件环节、48 种干扰或故障、32 条关键词和 32 道复习题。
 
 **在 GitHub 上下载试学**　选择 **Code → Download ZIP**，解压后双击 `审阅/设备总览.html`。也可以只下载 `审阅/index.html`，用浏览器打开即可离线体验全部设备。
@@ -69,4 +71,12 @@ python -B pwa_test.py
 
 不接患者、设备或医院系统。无诊疗建议、真实患者数据、临床阈值、给药参数和商业图片。模型仅为非比例教学剖面，不能据此推断具体型号的内部布局或性能。仿真自洽不等于仪器准确性或临床验证。
 
-运行时包含 [Three.js r188](https://github.com/mrdoob/three.js/tree/r188) 的 three.core.js、three.module.js、RoundedBoxGeometry.js，按 [MIT 许可](vendor/THREE-LICENSE.txt) 保留声明。模块链接改为浏览器内存地址以支持离线文件。界面图标与模型为项目代码绘制。资料仅列出处并自行概述，版权归各权利人。未代项目权利人决定原创部分的开源许可，公开前仍需由权利人决定。
+运行时包含 [Three.js r188](https://github.com/mrdoob/three.js/tree/r188) 的 three.core.js、three.module.js、RoundedBoxGeometry.js，按 [MIT 许可](vendor/THREE-LICENSE.txt) 保留声明。模块链接改为浏览器内存地址以支持离线文件。界面图标与模型为项目代码绘制。资料仅列出处并自行概述，版权归各权利人。
+
+## 免费使用与二次开发
+
+项目原创代码、教学图示和配套文档采用 [MIT 许可证](LICENSE)。欢迎免费使用、Fork、修改和再分发。发布副本或实质性部分时，请一并保留版权和许可声明。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
+
+## Quick start
+
+Explore 16 medical device models, their signal paths and possible interference using synthetic data. [Download the ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.

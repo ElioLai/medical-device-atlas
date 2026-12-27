@@ -55,7 +55,7 @@ def verify():
 
 def main():
  total=verify()
- sourceFiles=[]
+ sourceFiles=[ROOT/'LICENSE']
  for path,extensions in [('src',{'.css','.js','.html','.webp','.json','.svg','.webmanifest'}),('tools',{'.js','.py','.cjs'}),('vendor',{'.js','.txt'})]:
   sourceFiles+=safe_files(ROOT/path,extensions)
  sourceFiles+=[ROOT/s for s in ['README.md','使用说明.md','build.py','pwa_test.py','test.py','signals.cjs','checks/资料与教学边界.md','checks/release.md']]
@@ -65,7 +65,7 @@ def main():
  source=pack('源码与核验-DeviceAtlas.zip',[(p,p.relative_to(ROOT)) for p in sourceFiles])
  pages=safe_files(REVIEW,{'.html','.svg','.webmanifest','.js'})
  assert len([p for p in pages if p.suffix=='.html'])==18
- extra=['使用说明.md','checks/资料与教学边界.md','vendor/THREE-LICENSE.txt']
+ extra=['LICENSE','使用说明.md','checks/资料与教学边界.md','vendor/THREE-LICENSE.txt']
  product=pack('离线试学-医疗器械图谱.zip',[(p,p.relative_to(REVIEW)) for p in pages]+[(ROOT/p,p) for p in extra])
  run=tempfile.TemporaryDirectory(prefix='bundle-check-',dir=CHECKS)
  test=P(run.name).resolve();assert test.parent==CHECKS.resolve()
