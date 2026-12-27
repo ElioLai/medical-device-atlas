@@ -1,5 +1,7 @@
 # Device Atlas · 医疗器械原理图谱
 
+**[在线打开器械图谱](https://eliolai.github.io/medical-device-atlas/)** · [设备总览](https://eliolai.github.io/medical-device-atlas/%E8%AE%BE%E5%A4%87%E6%80%BB%E8%A7%88.html)
+
 [下载 ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE) · [器械预览](checks/v2/1366-pulse.png)
 
 转动模型、拆开外壳，沿着信号链观察干扰如何改变读数。图谱提供中英文两种语言，涵盖 16 种设备、80 个组件环节、48 种干扰或故障、32 条关键词和 32 道复习题。
@@ -73,10 +75,16 @@ python -B pwa_test.py
 
 运行时包含 [Three.js r188](https://github.com/mrdoob/three.js/tree/r188) 的 three.core.js、three.module.js、RoundedBoxGeometry.js，按 [MIT 许可](vendor/THREE-LICENSE.txt) 保留声明。模块链接改为浏览器内存地址以支持离线文件。界面图标与模型为项目代码绘制。资料仅列出处并自行概述，版权归各权利人。
 
+## 在线使用与发布
+
+首次缓存包括完整实验室和设备总览。独立设备页在访问后按需缓存。
+
+更新课程后，请按上面的构建步骤重新生成 `审阅` 目录。将更新后的网页文件提交到 `main` 后，[GitHub Pages 部署流程](https://github.com/ElioLai/medical-device-atlas/actions/workflows/pages.yml) 会发布本站。
+
 ## 免费使用与二次开发
 
 项目原创代码、教学图示和配套文档采用 [MIT 许可证](LICENSE)。欢迎免费使用、Fork、修改和再分发。发布副本或实质性部分时，请一并保留版权和许可声明。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
 
 ## Quick start
 
-Explore 16 medical device models, their signal paths and possible interference using synthetic data. [Download the ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
+[Open the interactive lab](https://eliolai.github.io/medical-device-atlas/). Explore 16 medical device models, their signal paths and possible interference using synthetic data. [Download the ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
