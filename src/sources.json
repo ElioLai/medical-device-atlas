@@ -1,0 +1,187 @@
+{
+  "tiPulse": [
+    "TI · Single-Chip Pulse Oximeter Reference Design With 90-dB Dynamic Range for Lower PI",
+    "TIDUF16 · 2023-12 · §1 Fig. 1-1, §2 Figs. 2-1, 2-5 · pp. 2–3, 6",
+    "https://www.ti.com/lit/ug/tiduf16/tiduf16.pdf"
+  ],
+  "tiAfe": [
+    "TI · AFE4404 Ultra-Small, Integrated AFE for Wearable, Optical, Heart-Rate Monitoring and Bio-Sensing",
+    "Rev. D · pp. 1, 14, 70 · TIA / ADC / ambient subtraction",
+    "https://www.ti.com/lit/ds/symlink/afe4404.pdf"
+  ],
+  "fdaPulse": [
+    "FDA · Pulse Oximeters",
+    "Limitations and factors affecting accuracy",
+    "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters"
+  ],
+  "tiEcg": [
+    "TI · ADS1298ECGFE-PDK, ADS1198ECGFE-PDK",
+    "SBAU171D · 2016-01 · §§4.6–4.8 · Tables 2–3",
+    "https://www.ti.com/lit/ug/sbau171d/sbau171d.pdf"
+  ],
+  "adEcg": [
+    "Analog Devices · AD8232 Single-Lead, Heart Rate Monitor Front End",
+    "Overview / Features / Product Details · Rev. D datasheet entry",
+    "https://www.analog.com/en/products/ad8232.html"
+  ],
+  "tiMonitor": [
+    "TI · Multiparameter Front-End Reference Design for Vital Signs Patient Monitor",
+    "TIDUEO2A · 2019-05 · §3.1 Fig. 1, §3.2",
+    "https://www.ti.com/lit/ug/tidueo2a/tidueo2a.pdf"
+  ],
+  "nxpBp": [
+    "NXP · Digital Blood Pressure Meter",
+    "AN1571 Rev. 1 · 2005-05 · DL200 p. 824 · Introduction",
+    "https://www.nxp.com/docs/en/supporting-information/DL200.pdf#page=824"
+  ],
+  "adBp": [
+    "Analog Devices · Blood Pressure Monitor Design Considerations",
+    "Automatic Monitor Types / Measurement Techniques",
+    "https://www.analog.com/en/resources/technical-articles/blood-pressure-monitor-design-considerations.html"
+  ],
+  "omBp": [
+    "OMRON · Blood Pressure Monitors & Cuffs",
+    "Factors Affecting Accuracy of Blood Pressure Monitors",
+    "https://omronhealthcare.com/blood-pressure-monitors"
+  ],
+  "tiTemp": [
+    "TI · Increasing Flexibility in Your Electrical Thermometer Designs With Low-Cost MSPM",
+    "SLAAEA0 · 2023-03 · Contact thermometers · Fig. 3, p. 2",
+    "https://www.ti.com/lit/ab/slaaea0/slaaea0.pdf"
+  ],
+  "mlx": [
+    "Melexis · MLX90614 Infra Red Thermometer",
+    "Rev. 020 · 2025-07-14 · p. 29 · thermopile and chip temperature",
+    "https://www.melexis.com/-/media/files/documents/datasheets/mlx90614-datasheet-melexis.pdf"
+  ],
+  "fdaIr": [
+    "FDA · Non-contact Infrared Thermometers",
+    "Limitations / Proper Use / Fig. 1",
+    "https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/non-contact-infrared-thermometers"
+  ],
+  "tiUs": [
+    "TI · Signal Processing Overview of Ultrasound Systems for Medical Imaging",
+    "SPRAB12 · 2008-11 · §§2, 4.1, 6",
+    "https://www.ti.com/lit/wp/sprab12/sprab12.pdf"
+  ],
+  "fdaUs": [
+    "FDA · Ultrasound Imaging",
+    "Description · coupling, echo strength and travel time",
+    "https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging"
+  ],
+  "nihXr": [
+    "NIH / NIBIB · X-Rays",
+    "2022-06 · p. 1 · How do medical X-rays work?",
+    "https://www.nibib.nih.gov/sites/default/files/2022-09/Fact-Sheet-X-Rays-June-2022.pdf"
+  ],
+  "dr": [
+    "Hamamatsu Photonics · X-ray digital radiography (DR)",
+    "Indirect conversion / scintillator / flat panel detector",
+    "https://www.hamamatsu.com/us/en/applications/medical-imaging/x-ray-digital-radiography-DR.html"
+  ],
+  "iaea": [
+    "IAEA · Handbook of Basic Quality Control Tests for Diagnostic Radiology",
+    "Human Health Series 47 · 2023 · §§2.2.13, 2.2.14, 2.2.21, 5.2.1",
+    "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB2021_web.pdf"
+  ],
+  "ct": [
+    "FDA · What is Computed Tomography?",
+    "CT imaging system / rotating X-ray source / detectors / cross sections",
+    "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-computed-tomography"
+  ],
+  "fdaMr": [
+    "FDA · MRI (Magnetic Resonance Imaging)",
+    "Description · magnetic field, RF transmission and signal detection",
+    "https://www.fda.gov/radiation-emitting-products/medical-imaging/mri-magnetic-resonance-imaging"
+  ],
+  "mri": [
+    "Siemens Healthineers Academy · MR Basic",
+    "Spatial encoding / K-space / image reconstruction · HOOD05162002737284",
+    "https://academy.siemens-healthineers.com/_/en-us/mr-basic/"
+  ],
+  "ivd": [
+    "FDA · Overview of IVD Regulation",
+    "What is an in vitro diagnostic product?",
+    "https://www.fda.gov/medical-devices/ivd-regulatory-assistance/overview-ivd-regulation"
+  ],
+  "hitachi": [
+    "Hitachi High-Tech · Automatic Analyzer 3500",
+    "Overview / Specifications · absorbance and scattered light",
+    "https://www.hitachi-hightech.com/global/en/products/healthcare/diagnostics/clinical-analyzers/ca/3500.html"
+  ],
+  "beer": [
+    "Shimadzu · How do you use the Beer-Lambert Law to perform quantitative analysis?",
+    "UV-Vis FAQ · Light and theory · 10",
+    "https://www.ssi.shimadzu.com/service-support/faq/uv-vis/light-and-theory/10/index.html"
+  ],
+  "tiGlu": [
+    "TI · Designing a Blood Glucose Meter and Pulse Oximeter with the MSP430 MCU",
+    "SSZT629 · 2018-09 · p. 1 · Fig. 1 and electrochemical test strips",
+    "https://www.ti.com/lit/ta/sszt629/sszt629.pdf"
+  ],
+  "adGlu": [
+    "Analog Devices · Blood Glucose Meters",
+    "Electrochemical Test-Strip Configurations",
+    "https://www.analog.com/en/resources/technical-articles/2022/07/16/10/51/blood-glucose-meters.html"
+  ],
+  "fdaGlu": [
+    "FDA · Blood Glucose Monitoring Devices",
+    "Factors that may affect results / environmental conditions",
+    "https://www.fda.gov/medical-devices/in-vitro-diagnostics/blood-glucose-monitoring-devices"
+  ],
+  "beck": [
+    "Beckman Coulter · Behind the Coulter Principle",
+    "Aperture / displacement / impedance pulse",
+    "https://www.beckman.com/support/faq/scientific/behind-the-coulter-principle"
+  ],
+  "coinc": [
+    "Beckman Coulter · Coulter Principle Short Course Chapter 2",
+    "Coincidence · Figs. 2.4–2.6",
+    "https://www.beckman.com/resources/technologies/coulter-principle/coulter-principle-short-course-chapter-2"
+  ],
+  "sys": [
+    "Sysmex · XT-2000i and XT-1800i",
+    "MKT-10-1136 · p. 3 · DC detection of RBCs and PLTs",
+    "https://sysmex.com/us/en/Products/Hematology/XTSeries/Documents/Brochure_XT-2000i_and_XT-1800i_MKT-10-1136.pdf"
+  ],
+  "pump": [
+    "Watson-Marlow · Peristaltic pumps – how do they work?",
+    "Roller compression / tubing recovery / positive displacement",
+    "https://www.wmfts.com/en-us/support/pump-principles/peristaltic-pumps-how-they-work/"
+  ],
+  "tiVent": [
+    "TI · Air Blower and Valve Control Reference Design for Respiratory Applications",
+    "TIDUER8 · 2020-08 · §1.1 Medical Respiratory Systems, p. 2",
+    "https://www.ti.com/lit/ug/tiduer8/tiduer8.pdf"
+  ],
+  "ham": [
+    "Hamilton Medical · HAMILTON-T1 Operator’s Manual",
+    "SW 2.1x · 624369/04 · p. 408 · VLeak / monitored volumes",
+    "https://www.hamilton-medical.com/dam/jcr%3A03479a1a-ceac-4bf9-8ec3-dc45c8228112/HAMILTON-T1_ops-manual_v2.1x_en_624369.04.pdf"
+  ],
+  "accuracy": [
+    "JCGM / BIPM · International Vocabulary of Metrology",
+    "VIM3 · §2.13 Measurement accuracy",
+    "https://jcgm.bipm.org/vim/en/2.13.html"
+  ],
+  "precision": [
+    "JCGM / BIPM · International Vocabulary of Metrology",
+    "VIM3 · §2.15 Measurement precision",
+    "https://jcgm.bipm.org/vim/en/2.15.html"
+  ],
+  "repeat": [
+    "JCGM / BIPM · International Vocabulary of Metrology",
+    "VIM3 · §2.21 Measurement repeatability",
+    "https://jcgm.bipm.org/vim/en/2.21.html"
+  ],
+  "fbp": [
+    "A. C. Kak & M. Slaney · Principles of Computerized Tomographic Imaging",
+    "IEEE Press, 1988 · Ch. 3 · Algorithms for Reconstruction · parallel projections",
+    "https://engineering.purdue.edu/~malcolm/pct/CTI_Ch03.pdf"
+  ],
+  "resolution": [
+    "JCGM / BIPM · International Vocabulary of Metrology",
+    "VIM3 · §4.14 Resolution",
+    "https://jcgm.bipm.org/vim/en/4.14.html"
+  ]
+}

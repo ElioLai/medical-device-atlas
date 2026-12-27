@@ -1,0 +1,121 @@
+{
+  "width": 320,
+  "language": "en",
+  "browser": "159.0.8154.58",
+  "sha256": "0894252fae1632806261218c72d43a2491588c7c64cefb4f70e4553ad59fc7d9",
+  "browserErrors": [],
+  "checks": [
+    {
+      "id": "pulse",
+      "title": "Transmission pulse oximeter",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ecg",
+      "title": "12-lead electrocardiograph",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "patch",
+      "title": "Single-lead ECG recorder",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "monitor",
+      "title": "Multiparameter monitor",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "cuff",
+      "title": "Oscillometric blood pressure monitor",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "probe",
+      "title": "Contact thermometer",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "infrared",
+      "title": "Infrared thermometer",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ultrasound",
+      "title": "Ultrasound scanner",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "xray",
+      "title": "Digital X-ray radiography",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ct",
+      "title": "Computed tomography scanner",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "mri",
+      "title": "Magnetic resonance imaging",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "chemistry",
+      "title": "Photometric chemistry analyzer",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "glucose",
+      "title": "Electrochemical glucose meter",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "counter",
+      "title": "Hematology impedance counter",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "pump",
+      "title": "Peristaltic infusion mechanism",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ventilator",
+      "title": "Ventilator flow circuit",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    }
+  ]
+}

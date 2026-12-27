@@ -1,0 +1,18 @@
+{
+  "pulse": "设备/01 透射式脉搏血氧仪.html",
+  "ecg": "设备/02 十二导联心电图机.html",
+  "patch": "设备/03 单导联心电采集器.html",
+  "monitor": "设备/04 多参数监护仪.html",
+  "cuff": "设备/05 示波法电子血压计.html",
+  "probe": "设备/06 接触式电子体温计.html",
+  "infrared": "设备/07 非接触红外体温计.html",
+  "ultrasound": "设备/08 超声成像仪.html",
+  "xray": "设备/09 数字 X 光摄影机.html",
+  "ct": "设备/10 X 射线计算机断层扫描仪.html",
+  "mri": "设备/11 磁共振成像仪.html",
+  "chemistry": "设备/12 生化分析仪 · 吸光度法.html",
+  "glucose": "设备/13 电化学血糖仪.html",
+  "counter": "设备/14 血细胞分析仪 · 阻抗计数.html",
+  "pump": "设备/15 输注机构 · 蠕动泵头.html",
+  "ventilator": "设备/16 呼吸机 · 气路与反馈.html"
+}

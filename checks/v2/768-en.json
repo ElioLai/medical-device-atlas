@@ -1,0 +1,121 @@
+{
+  "width": 768,
+  "language": "en",
+  "browser": "159.0.8154.58",
+  "sha256": "0894252fae1632806261218c72d43a2491588c7c64cefb4f70e4553ad59fc7d9",
+  "browserErrors": [],
+  "checks": [
+    {
+      "id": "pulse",
+      "title": "Transmission pulse oximeter PPG",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ecg",
+      "title": "12-lead electrocardiograph ECG",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "patch",
+      "title": "Single-lead ECG recorder 1-ECG",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "monitor",
+      "title": "Multiparameter monitor MON",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "cuff",
+      "title": "Oscillometric blood pressure monitor NIBP",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "probe",
+      "title": "Contact thermometer NTC",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "infrared",
+      "title": "Infrared thermometer IR",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ultrasound",
+      "title": "Ultrasound scanner B-MODE",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "xray",
+      "title": "Digital X-ray radiography DR",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ct",
+      "title": "Computed tomography scanner CT",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "mri",
+      "title": "Magnetic resonance imaging MRI",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "chemistry",
+      "title": "Photometric chemistry analyzer IVD · OPT",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "glucose",
+      "title": "Electrochemical glucose meter IVD · EC",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "counter",
+      "title": "Hematology impedance counter IVD · Z",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "pump",
+      "title": "Peristaltic infusion mechanism PUMP",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ventilator",
+      "title": "Ventilator flow circuit VENT",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    }
+  ]
+}

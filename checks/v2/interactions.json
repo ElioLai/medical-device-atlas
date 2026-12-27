@@ -1,0 +1,35 @@
+[
+  {
+    "width": 1366,
+    "touch": false,
+    "webgl": true,
+    "phases": [
+      "红光",
+      "红外 · 伪色",
+      "关灯采样"
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "touch": true,
+    "webgl": true,
+    "phases": [
+      "红光",
+      "红外 · 伪色",
+      "关灯采样"
+    ],
+    "errors": []
+  },
+  {
+    "width": 320,
+    "touch": true,
+    "webgl": false,
+    "phases": [
+      "红光",
+      "红外 · 伪色",
+      "关灯采样"
+    ],
+    "errors": []
+  }
+]

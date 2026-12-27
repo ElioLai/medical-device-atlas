@@ -1,0 +1,33 @@
+# Generated archives, local-only iterations and caches
+/*.zip
+/archive/
+__pycache__/
+*.py[co]
+node_modules/
+.env
+.env.*
+*.local
+Thumbs.db
+.DS_Store
+
+# Keep only the verified release evidence
+/checks/*
+!/checks/release.md
+!/checks/资料与教学边界.md
+!/checks/v2/
+/checks/v2/*
+!/checks/v2/*-zh.json
+!/checks/v2/*-en.json
+!/checks/v2/extras.json
+!/checks/v2/interactions.json
+!/checks/v2/pwa.json
+!/checks/v2/numeric.json
+!/checks/v2/direct.log
+!/checks/v2/pages.json
+!/checks/v2/models.png
+!/checks/v2/imaging.png
+!/checks/v2/1366-library-zh.png
+!/checks/v2/390-review-zh.png
+!/checks/v2/1366-pulse.png
+!/checks/v2/1366-accuracy-zh.png
+!/checks/v2/390-ct-comparison.png

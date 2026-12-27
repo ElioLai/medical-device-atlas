@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.zip binary
+vendor/** -text -diff linguist-vendored
+src/icon.svg -text whitespace=cr-at-eol
+src/manifest.webmanifest -text whitespace=cr-at-eol
+审阅/** -text -diff linguist-generated

@@ -1,0 +1,121 @@
+{
+  "width": 1366,
+  "language": "zh",
+  "browser": "159.0.8154.58",
+  "sha256": "0894252fae1632806261218c72d43a2491588c7c64cefb4f70e4553ad59fc7d9",
+  "browserErrors": [],
+  "checks": [
+    {
+      "id": "pulse",
+      "title": "透射式脉搏血氧仪 PPG",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ecg",
+      "title": "十二导联心电图机 ECG",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "patch",
+      "title": "单导联心电采集器 1-ECG",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "monitor",
+      "title": "多参数监护仪 MON",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "cuff",
+      "title": "示波法电子血压计 NIBP",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "probe",
+      "title": "接触式电子体温计 NTC",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "infrared",
+      "title": "非接触红外体温计 IR",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ultrasound",
+      "title": "超声成像仪 B-MODE",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "xray",
+      "title": "数字 X 光摄影机 DR",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ct",
+      "title": "X 射线计算机断层扫描仪 CT",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "mri",
+      "title": "磁共振成像仪 MRI",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "chemistry",
+      "title": "生化分析仪 · 吸光度法 IVD · OPT",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "glucose",
+      "title": "电化学血糖仪 IVD · EC",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "counter",
+      "title": "血细胞分析仪 · 阻抗计数 IVD · Z",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "pump",
+      "title": "输注机构 · 蠕动泵头 PUMP",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    },
+    {
+      "id": "ventilator",
+      "title": "呼吸机 · 气路与反馈 VENT",
+      "coverage": 23,
+      "errors": [],
+      "pins": []
+    }
+  ]
+}
