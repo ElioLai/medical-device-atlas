@@ -1,8 +1,13 @@
 # Device Atlas · 医疗器械原理图谱
 
+> [!IMPORTANT]
+> **个人和企业内部均可免费使用。** 可以用它开展收费业务，例如检测并交付报告。未经书面授权，禁止出售原版或改版、收取下载或使用费，或将其功能打包进付费产品或服务。免费分享时请保留署名、项目链接和[完整许可](LICENSE)。
+>
+> **Free for personal and internal business use.** You may charge for your own work, such as testing and reports. Without written permission, you may not sell the original or modified versions, charge for downloads or access, or bundle their features into paid products or services. Keep attribution, the project URL and the [full license](LICENSE) when sharing for free.
+
 **[在线打开器械图谱](https://eliolai.github.io/medical-device-atlas/)** · [设备总览](https://eliolai.github.io/medical-device-atlas/%E8%AE%BE%E5%A4%87%E6%80%BB%E8%A7%88.html)
 
-[下载 ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE) · [器械预览](checks/v2/1366-pulse.png)
+[下载 ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip) · [使用许可](LICENSE) · [器械预览](checks/v2/1366-pulse.png)
 
 转动模型、拆开外壳，沿着信号链观察干扰如何改变读数。图谱提供中英文两种语言，涵盖 16 种设备、80 个组件环节、48 种干扰或故障、32 条关键词和 32 道复习题。
 
@@ -83,8 +88,8 @@ python -B pwa_test.py
 
 ## 免费使用与二次开发
 
-项目原创代码、教学图示和配套文档采用 [MIT 许可证](LICENSE)。欢迎免费使用、Fork、修改和再分发。发布副本或实质性部分时，请一并保留版权和许可声明。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
+本版本的原创代码、教学图示和配套文档适用[免费使用与禁止收费分发许可协议](LICENSE)。欢迎 Fork、修改和免费分享，发布修改版时请标明改动。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
 
 ## Quick start
 
-[Open the interactive lab](https://eliolai.github.io/medical-device-atlas/). Explore 16 medical device models, their signal paths and possible interference using synthetic data. [Download the ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
+[Open the interactive lab](https://eliolai.github.io/medical-device-atlas/). Explore 16 medical device models, their signal paths and possible interference using synthetic data. [Download the ZIP](https://github.com/ElioLai/medical-device-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. See the [terms for use and free redistribution](LICENSE). Third-party materials retain their own terms.
